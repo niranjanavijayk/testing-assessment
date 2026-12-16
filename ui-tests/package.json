@@ -1,0 +1,17 @@
+{
+  "name": "saucedemo-ui-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:all": "node run-all-users.js",
+    "summary": "node summarize.js",
+    "report:standard": "npx playwright show-report reports/standard_user",
+    "report:problem": "npx playwright show-report reports/problem_user",
+    "report:error": "npx playwright show-report reports/error_user"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^20.0.0"
+  }
+}

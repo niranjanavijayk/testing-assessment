@@ -1,0 +1,600 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\playwright.config.ts",
+    "rootDir": "C:/Users/user/Downloads/testing-assessment/testing-assessment/ui-tests/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/user/Downloads/testing-assessment/testing-assessment/ui-tests/test-results/problem_user",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/user/Downloads/testing-assessment/testing-assessment/ui-tests/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\test-results\\problem_user",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests",
+        "snapshotDir": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://www.saucedemo.com",
+          "headless": true,
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/problem_user",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/problem_user-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "shop.spec.ts",
+      "file": "shop.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "[problem_user] SauceDemo UI tests",
+          "file": "shop.spec.ts",
+          "line": 34,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UI-01 Valid login opens the products page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2679,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T12:12:32.923Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f3cfbb30272ae2b01352-59cec6bc3c659421664b",
+              "file": "shop.spec.ts",
+              "line": 36,
+              "column": 3
+            },
+            {
+              "title": "UI-02 Wrong password shows an error and stays on login (negative)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 810,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T12:12:36.094Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f3cfbb30272ae2b01352-8ce01f691812df2a7f8a",
+              "file": "shop.spec.ts",
+              "line": 42,
+              "column": 3
+            },
+            {
+              "title": "UI-03 Empty username shows \"Username is required\" (negative)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 839,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T12:12:36.916Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f3cfbb30272ae2b01352-b38701f813c893f2d922",
+              "file": "shop.spec.ts",
+              "line": 48,
+              "column": 3
+            },
+            {
+              "title": "UI-04 Sort by price low to high orders products correctly",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 1629,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   7.99,\u001b[39m\n\u001b[31m+   29.99,\u001b[39m\n\u001b[2m    9.99,\u001b[22m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[2m    15.99,\u001b[22m\n\u001b[32m-   29.99,\u001b[39m\n\u001b[2m    49.99,\u001b[22m\n\u001b[31m+   7.99,\u001b[39m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   7.99,\u001b[39m\n\u001b[31m+   29.99,\u001b[39m\n\u001b[2m    9.99,\u001b[22m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[2m    15.99,\u001b[22m\n\u001b[32m-   29.99,\u001b[39m\n\u001b[2m    49.99,\u001b[22m\n\u001b[31m+   7.99,\u001b[39m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts:63:20",
+                        "location": {
+                          "file": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts",
+                          "column": 20,
+                          "line": 63
+                        },
+                        "snippet": " \u001b[90m 61 |\u001b[39m       \u001b[33m.\u001b[39mmap((t) \u001b[33m=>\u001b[39m parseFloat(t\u001b[33m.\u001b[39mreplace(\u001b[32m'$'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m''\u001b[39m)))\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m     expect(dialogs\u001b[33m,\u001b[39m \u001b[32m'no error popup should appear while sorting'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 63 |\u001b[39m     expect(prices)\u001b[33m.\u001b[39mtoEqual([\u001b[33m...\u001b[39mprices]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m a \u001b[33m-\u001b[39m b))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 64 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m\n \u001b[90m 66 |\u001b[39m   \u001b[90m// ---------- CART ----------\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts",
+                            "column": 20,
+                            "line": 63
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   7.99,\u001b[39m\n\u001b[31m+   29.99,\u001b[39m\n\u001b[2m    9.99,\u001b[22m\n\u001b[32m-   15.99,\u001b[39m\n\u001b[2m    15.99,\u001b[22m\n\u001b[32m-   29.99,\u001b[39m\n\u001b[2m    49.99,\u001b[22m\n\u001b[31m+   7.99,\u001b[39m\n\u001b[31m+   15.99,\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n \u001b[90m 61 |\u001b[39m       \u001b[33m.\u001b[39mmap((t) \u001b[33m=>\u001b[39m parseFloat(t\u001b[33m.\u001b[39mreplace(\u001b[32m'$'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m''\u001b[39m)))\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m     expect(dialogs\u001b[33m,\u001b[39m \u001b[32m'no error popup should appear while sorting'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 63 |\u001b[39m     expect(prices)\u001b[33m.\u001b[39mtoEqual([\u001b[33m...\u001b[39mprices]\u001b[33m.\u001b[39msort((a\u001b[33m,\u001b[39m b) \u001b[33m=>\u001b[39m a \u001b[33m-\u001b[39m b))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 64 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m\n \u001b[90m 66 |\u001b[39m   \u001b[90m// ---------- CART ----------\u001b[39m\n\u001b[2m    at C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts:63:20\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T12:12:37.763Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\test-results\\problem_user\\shop--problem-user-SauceDe-bd2d2-h-orders-products-correctly\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\test-results\\problem_user\\shop--problem-user-SauceDe-bd2d2-h-orders-products-correctly\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\test-results\\problem_user\\shop--problem-user-SauceDe-bd2d2-h-orders-products-correctly\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts",
+                        "column": 20,
+                        "line": 63
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "f3cfbb30272ae2b01352-64c4cf3227fff53b521c",
+              "file": "shop.spec.ts",
+              "line": 55,
+              "column": 3
+            },
+            {
+              "title": "UI-05 Adding two products updates the badge and cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2413,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T12:12:40.548Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f3cfbb30272ae2b01352-21809af2226454232b7d",
+              "file": "shop.spec.ts",
+              "line": 67,
+              "column": 3
+            },
+            {
+              "title": "UI-06 Removing a product from the cart empties it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1393,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T12:12:43.085Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f3cfbb30272ae2b01352-a529e57b2311c26dc9e8",
+              "file": "shop.spec.ts",
+              "line": 76,
+              "column": 3
+            },
+            {
+              "title": "UI-07 Checkout with empty form shows \"First Name is required\" (negative)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1354,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T12:12:44.485Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f3cfbb30272ae2b01352-f41fe61a39f68ad56c6f",
+              "file": "shop.spec.ts",
+              "line": 86,
+              "column": 3
+            },
+            {
+              "title": "UI-08 Complete checkout shows the order confirmation",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6554,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"firstName\"]')\nExpected: \u001b[32m\"Test\"\u001b[39m\nReceived: \u001b[31m\"User\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" locator('[data-test=\"firstName\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"firstName\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"text\" value=\"User\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"User\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"firstName\"]')\nExpected: \u001b[32m\"Test\"\u001b[39m\nReceived: \u001b[31m\"User\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" locator('[data-test=\"firstName\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"firstName\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"text\" value=\"User\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"User\"\u001b[22m\n\n    at C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts:97:59",
+                        "location": {
+                          "file": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts",
+                          "column": 59,
+                          "line": 97
+                        },
+                        "snippet": " \u001b[90m  95 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"lastName\"]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'User'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m  96 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"postalCode\"]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'673101'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  97 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"firstName\"]'\u001b[39m))\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'Test'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  98 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"lastName\"]'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'last name field must keep what was typed'\u001b[39m)\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'User'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m  99 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"continue\"]'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 100 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/checkout-step-two\\.html/\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts",
+                            "column": 59,
+                            "line": 97
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"firstName\"]')\nExpected: \u001b[32m\"Test\"\u001b[39m\nReceived: \u001b[31m\"User\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" locator('[data-test=\"firstName\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"firstName\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"text\" value=\"User\" id=\"first-name\" name=\"firstName\" autocorrect=\"off\" data-test=\"firstName\" autocapitalize=\"none\" aria-label=\"First Name\" placeholder=\"First Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"User\"\u001b[22m\n\n\n \u001b[90m  95 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"lastName\"]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'User'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m  96 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"postalCode\"]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'673101'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  97 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"firstName\"]'\u001b[39m))\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'Test'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  98 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"lastName\"]'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'last name field must keep what was typed'\u001b[39m)\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'User'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m  99 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"continue\"]'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 100 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/checkout-step-two\\.html/\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts:97:59\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts",
+                            "column": 14,
+                            "line": 31
+                          },
+                          "message": "Error: page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n\n\n \u001b[90m 29 |\u001b[39m   \u001b[36mconst\u001b[39m id \u001b[33m=\u001b[39m info\u001b[33m.\u001b[39mtitle\u001b[33m.\u001b[39mmatch(\u001b[35m/UI-\\d+/\u001b[39m)\u001b[33m?.\u001b[39m[\u001b[35m0\u001b[39m] \u001b[33m??\u001b[39m \u001b[32m'test'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m   fs\u001b[33m.\u001b[39mmkdirSync(\u001b[33mSHOT_DIR\u001b[39m\u001b[33m,\u001b[39m { recursive\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({ path\u001b[33m:\u001b[39m path\u001b[33m.\u001b[39mjoin(\u001b[33mSHOT_DIR\u001b[39m\u001b[33m,\u001b[39m \u001b[32m`${id}-${info.status}.png`\u001b[39m)\u001b[33m,\u001b[39m fullPage\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m\n \u001b[90m 34 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m`[${USER}] SauceDemo UI tests`\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[2m    at C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts:31:14\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T12:12:45.848Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\test-results\\problem_user\\shop--problem-user-SauceDe-c2d0d-hows-the-order-confirmation\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\test-results\\problem_user\\shop--problem-user-SauceDe-c2d0d-hows-the-order-confirmation\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\test-results\\problem_user\\shop--problem-user-SauceDe-c2d0d-hows-the-order-confirmation\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts",
+                        "column": 59,
+                        "line": 97
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "f3cfbb30272ae2b01352-69b91fa1c3fb97412cc0",
+              "file": "shop.spec.ts",
+              "line": 92,
+              "column": 3
+            },
+            {
+              "title": "UI-09 Every product shows its own image (visual)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 3399,
+                      "error": {
+                        "message": "Error: all 6 products should have different images\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m6\u001b[39m\nReceived: \u001b[31m1\u001b[39m",
+                        "stack": "Error: all 6 products should have different images\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m6\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n    at C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts:110:79",
+                        "location": {
+                          "file": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts",
+                          "column": 79,
+                          "line": 110
+                        },
+                        "snippet": " \u001b[90m 108 |\u001b[39m     \u001b[36mconst\u001b[39m srcs \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_item_img img'\u001b[39m)\u001b[33m.\u001b[39mevaluateAll(\n \u001b[90m 109 |\u001b[39m       (imgs) \u001b[33m=>\u001b[39m imgs\u001b[33m.\u001b[39mmap((i) \u001b[33m=>\u001b[39m (i \u001b[36mas\u001b[39m \u001b[33mHTMLImageElement\u001b[39m)\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'src'\u001b[39m)))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 110 |\u001b[39m     expect(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(srcs)\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m'all 6 products should have different images'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m6\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 111 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 112 |\u001b[39m\n \u001b[90m 113 |\u001b[39m   test(\u001b[32m'UI-10 Add to cart and Remove work for every product (badge, cart page)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts",
+                            "column": 79,
+                            "line": 110
+                          },
+                          "message": "Error: all 6 products should have different images\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m6\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n \u001b[90m 108 |\u001b[39m     \u001b[36mconst\u001b[39m srcs \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.inventory_item_img img'\u001b[39m)\u001b[33m.\u001b[39mevaluateAll(\n \u001b[90m 109 |\u001b[39m       (imgs) \u001b[33m=>\u001b[39m imgs\u001b[33m.\u001b[39mmap((i) \u001b[33m=>\u001b[39m (i \u001b[36mas\u001b[39m \u001b[33mHTMLImageElement\u001b[39m)\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'src'\u001b[39m)))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 110 |\u001b[39m     expect(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(srcs)\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m'all 6 products should have different images'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m6\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 111 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 112 |\u001b[39m\n \u001b[90m 113 |\u001b[39m   test(\u001b[32m'UI-10 Add to cart and Remove work for every product (badge, cart page)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts:110:79\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts",
+                            "column": 14,
+                            "line": 31
+                          },
+                          "message": "Error: page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n\n\n \u001b[90m 29 |\u001b[39m   \u001b[36mconst\u001b[39m id \u001b[33m=\u001b[39m info\u001b[33m.\u001b[39mtitle\u001b[33m.\u001b[39mmatch(\u001b[35m/UI-\\d+/\u001b[39m)\u001b[33m?.\u001b[39m[\u001b[35m0\u001b[39m] \u001b[33m??\u001b[39m \u001b[32m'test'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m   fs\u001b[33m.\u001b[39mmkdirSync(\u001b[33mSHOT_DIR\u001b[39m\u001b[33m,\u001b[39m { recursive\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({ path\u001b[33m:\u001b[39m path\u001b[33m.\u001b[39mjoin(\u001b[33mSHOT_DIR\u001b[39m\u001b[33m,\u001b[39m \u001b[32m`${id}-${info.status}.png`\u001b[39m)\u001b[33m,\u001b[39m fullPage\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m\n \u001b[90m 34 |\u001b[39m test\u001b[33m.\u001b[39mdescribe(\u001b[32m`[${USER}] SauceDemo UI tests`\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[2m    at C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts:31:14\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T12:12:54.318Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\test-results\\problem_user\\shop--problem-user-SauceDe-b12f0-shows-its-own-image-visual-\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\test-results\\problem_user\\shop--problem-user-SauceDe-b12f0-shows-its-own-image-visual-\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\user\\Downloads\\testing-assessment\\testing-assessment\\ui-tests\\tests\\shop.spec.ts",
+                        "column": 79,
+                        "line": 110
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "f3cfbb30272ae2b01352-2947f89a50a6bbd1e5d8",
+              "file": "shop.spec.ts",
+              "line": 106,
+              "column": 3
+            },
+            {
+              "title": "UI-10 Add to cart and Remove work for every product (badge, cart page)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1938,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T12:12:58.975Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f3cfbb30272ae2b01352-eb41f498e886cd7e044d",
+              "file": "shop.spec.ts",
+              "line": 113,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-16T12:12:32.463Z",
+    "duration": 28948.400999999998,
+    "expected": 7,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}
