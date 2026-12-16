@@ -82,18 +82,18 @@ Automatic screenshots: `evidence/ui-auto/<user>/<ID>-failed.png`. Manual screens
 **Steps:** `POST /booking` with `totalprice: -100`, then `GET /booking/{id}`.
 **Expected:** `400`, nothing saved.
 **Actual:** `200`; booking created and read-back shows `totalprice: -100`.
-**Evidence:** `evidence/backend-postman/B2_read.png`; BE-02 in results.
+**Evidence:** `evidence/backend-postman/BE-02-readback.png`; BE-02 in results.
 
 ## BUG-BE-02 – Checkout before check-in accepted and saved
 **Layer:** Backend | **Severity:** High | **Priority:** High
 **Steps:** `POST /booking` with checkin 2026-12-20 and checkout 2026-12-10, then read back.
 **Expected:** `400`, nothing saved.
 **Actual:** `200`; saved with checkin 2026-12-20 and checkout 2026-12-10.
-**Evidence:** `evidence/backend-postman/B3_read.png`; BE-03 in results.
+**Evidence:** `evidence/backend-postman/BE-03-readback.png`; BE-03 in results.
 
 ## BUG-BE-03 – Price "abc" accepted and saved as null
 **Layer:** Backend | **Severity:** High | **Priority:** Medium
 **Steps:** `POST /booking` with `totalprice: "abc"`, then read back.
 **Expected:** `400` "price must be a number"; nothing saved.
 **Actual:** `200`; booking created and `totalprice` saved as `null`.
-**Evidence:** `evidence/backend-postman/B4_read.png`; BE-04 in results.
+**Evidence:** `evidence/backend-postman/BE-04-readback.png`; BE-04 in results.
