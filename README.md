@@ -1,204 +1,70 @@
-# Quality Assurance Testing Portfolio
+# Backend, API, and UI Testing Assessment
 
-**Author:** Niranjana Vijay K  
-**Project:** Backend, API, and UI Testing Assessment  
+**Name:** Niranjana Vijay K  
 **Assessment date:** 16 December 2026  
-**Scope:** Manual and automated testing across UI, API, and backend layers
 
-This repository contains a complete quality assurance assessment of two public demonstration applications:
+This repository documents the test design, manual and automated execution, results, and defects identified while testing the SauceDemo web application and the Restful-Booker API.
 
-| Layer | Application | Testing approach |
-|---|---|---|
-| UI | [SauceDemo](https://www.saucedemo.com) | Manual test execution and Playwright automation |
-| API | [Restful-Booker](https://restful-booker.herokuapp.com) | Go API tests and Postman collections |
-| Backend | Restful-Booker persisted booking data | API read-back validation with Go and Postman |
+## Assessment Scope
 
-The objective was to validate positive flows, negative scenarios, data persistence, response codes, security checks, performance, and user-facing behavior.
-
----
-
-## Assessment Summary
-
-| Area | Result |
-|---|---:|
-| UI test cases | 10 per user across 3 user profiles |
-| API test cases | 15 |
-| Backend test cases | 4 |
-| UI defects documented | 5 |
-| API defects documented | 3 |
-| Backend defects documented | 3 |
-| Total documented defects | 11 |
-
-### UI results
-
-| SauceDemo user profile | Passed | Failed | Finding |
-|---|---:|---:|---|
-| `standard_user` | 10 | 0 | Control profile; all tests passed |
-| `problem_user` | 7 | 3 | Sorting, checkout, and product image defects |
-| `error_user` | 8 | 2 | Sorting and checkout defects |
-
-The detailed matrix is available in [evidence/reports/ui-results.md](evidence/reports/ui-results.md).
-
-### API and backend results
-
-The Go test run contains 19 API/backend results: 12 passed and 7 failed. The four backend checks are included in this run: 1 passed and 3 failed. The API subset includes 15 checks: 11 passed and 4 failed.
-
-The complete expected-versus-actual report is available in [evidence/reports/api-test-results.md](evidence/reports/api-test-results.md).
-
----
-
-## Testing Approach
-
-1. **Test planning:** Test cases were defined with clear prerequisites, test data, steps, and expected outcomes.
-2. **Positive testing:** Confirmed that valid login, cart, checkout, booking, update, and deletion flows work.
-3. **Negative testing:** Checked wrong credentials, missing fields, malformed JSON, unauthorized requests, empty forms, and unknown IDs.
-4. **Boundary testing:** Tested invalid prices and illogical check-in/check-out dates.
-5. **Data persistence:** Read created or updated bookings back from the API to verify saved values.
-6. **Evidence capture:** Captured Playwright screenshots, Postman responses, automated reports, and defect-specific screenshots.
-7. **Defect reporting:** Documented reproduction steps, actual and expected behavior, evidence, severity, and priority.
-
----
-
-## Repository Structure
-
-```text
-.
-├── README.md
-├── run-all.ps1                 # Windows test runner
-├── run-all.sh                  # Linux/macOS/Git Bash test runner
-├── docs/
-│   ├── 01-test-cases-ui.md
-│   ├── 02-test-cases-api.md
-│   ├── 03-test-cases-backend.md
-│   └── 04-bug-reports.md
-├── ui-tests/                   # Playwright TypeScript tests
-├── api-tests/                  # Go API and backend tests
-├── postman/                    # Postman collection
-└── evidence/
-    ├── reports/                # Consolidated and generated reports
-    ├── ui-auto/                # Screenshot from each UI test
-    ├── ui-manual/              # Manual defect evidence
-    ├── api-postman/            # API request and response evidence
-    └── backend-postman/        # Backend read-back evidence
-```
-
----
-
-## UI Testing
-
-### Tool and coverage
-
-- **Tool:** Playwright with TypeScript
-- **Browser:** Chromium
-- **Profiles:** `standard_user`, `problem_user`, and `error_user`
-- **Coverage:** Login, sorting, cart operations, checkout, product images, and button behavior
-
-The Playwright tests execute all 10 cases for each of the three profiles. Screenshots are captured after every test so pass and fail states can be reviewed independently.
-
-### UI evidence
-
-| Screenshot | Caption and description |
-|---|---|
-| ![Standard user passed checkout](evidence/ui-auto/standard_user/UI-08-passed.png) | **Control profile checkout passed:** The `standard_user` profile completed checkout and reached the order confirmation page. |
-| ![Problem user dog images](evidence/ui-manual/BUG-02_dog_images.png) | **Defect evidence:** The `problem_user` profile displayed incorrect or repeated product imagery instead of each product's own image. |
-| ![Error user sorting failure](evidence/ui-auto/error_user/UI-04-failed.png) | **Sorting defect:** The `error_user` profile failed the price sorting check and triggered the SauceDemo sorting error. |
-| ![Error user checkout failure](evidence/ui-auto/error_user/UI-08-failed.png) | **Checkout defect:** The `error_user` profile could not complete checkout because the last-name field behavior prevented valid form submission. |
-
-The full test design is documented in [docs/01-test-cases-ui.md](docs/01-test-cases-ui.md), and the per-profile matrix is in [evidence/reports/ui-results.md](evidence/reports/ui-results.md).
-
----
-
-## API Testing
-
-### Tool and coverage
-
-- **Tools:** Go `net/http` tests and Postman
-- **Coverage:** Authentication, create/read/update/delete operations, unauthorized access, malformed JSON, unknown IDs, missing fields, response time, and secret-field exposure
-
-The Go tests record the sent request, expected result, actual result, and final verdict. The Postman collection provides manually reviewable request and response evidence.
-
-### API evidence
-
-| Screenshot | Caption and description |
-|---|---|
-| ![Wrong password authentication defect](evidence/api-postman/API-02.png) | **Authentication defect:** A login attempt with the wrong password returned HTTP 200 rather than the expected unauthorized/client-error response. |
-| ![Delete status defect](evidence/api-postman/API-09.png) | **DELETE response defect:** A successful deletion returned HTTP 201, even though deletion normally should return HTTP 200 or 204. |
-| ![Missing firstname defect](evidence/api-postman/API-11.png) | **Input-validation defect:** Creating a booking without `firstname` produced HTTP 500 instead of a clear HTTP 400 client-error response. |
-| ![Postman collection runner](evidence/api-postman/postman-runner-1.png) | **Postman runner:** Collection execution summary for the API scenarios and their pass/fail statuses. |
-
-The test cases are in [docs/02-test-cases-api.md](docs/02-test-cases-api.md). The detailed expected-versus-actual report is in [evidence/reports/api-test-results.md](evidence/reports/api-test-results.md).
-
----
-
-## Backend Testing
-
-Backend validation used API read-back rather than direct database access:
-
-1. Create a booking.
-2. Request the booking by ID.
-3. Compare every saved field with the value originally sent.
-4. Verify that invalid records are rejected and not persisted.
-
-| Screenshot | Caption and description |
-|---|---|
-| ![Negative price read-back](evidence/backend-postman/BE-02-readback.png) | **Negative-price defect:** A booking submitted with `totalprice: -100` was created and read back with the invalid negative value still saved. |
-| ![Invalid date read-back](evidence/backend-postman/BE-03-readback.png) | **Invalid-date defect:** A booking with checkout before check-in was created and persisted without date-range validation. |
-| ![Text price read-back](evidence/backend-postman/B4_read.png) | **Invalid-type defect:** A text price value was accepted and stored as `null` rather than rejected by the API. |
-| ![Backend runner evidence](evidence/backend-postman/run_1.png) | **Backend test run:** Postman evidence for backend validation and read-back scenarios. |
-
-The backend test design is available in [docs/03-test-cases-backend.md](docs/03-test-cases-backend.md).
-
----
-
-## Defect Summary
-
-All defects, with reproduction steps and evidence references, are documented in [docs/04-bug-reports.md](docs/04-bug-reports.md).
-
-| ID | Layer | Defect | Severity |
+| Test layer | Application / target | Tools | Coverage |
 |---|---|---|---|
-| BUG-UI-01 | UI | `problem_user` received the same image for multiple products | Medium |
-| BUG-UI-02 | UI | `problem_user` sorting did not return ascending prices | Medium |
-| BUG-UI-03 | UI | `problem_user` misdirected last-name input into the first-name field | High |
-| BUG-UI-04 | UI | `error_user` sorting triggered an error popup | Medium |
-| BUG-UI-05 | UI | `error_user` checkout blocked by last-name field behavior | Critical |
-| BUG-API-01 | API | Invalid authentication requests returned HTTP 200 | High |
-| BUG-API-02 | API | DELETE returned HTTP 201 instead of 200/204 | Low |
-| BUG-API-03 | API | Missing `firstname` returned HTTP 500 instead of 400 | High |
-| BUG-BE-01 | Backend | Negative booking price was accepted and saved | High |
-| BUG-BE-02 | Backend | Checkout before check-in was accepted and saved | High |
-| BUG-BE-03 | Backend | Text price was accepted and saved as `null` | High |
+| UI | [SauceDemo](https://www.saucedemo.com) | Playwright, TypeScript, Chromium; manual browser checks | Login, sorting, cart, checkout, product images, and product actions |
+| API | [Restful-Booker](https://restful-booker.herokuapp.com) | Go `net/http`, Postman | Authentication, booking CRUD, authorization, input validation, response time, and response data |
+| Backend | Restful-Booker booking data | Go tests, Postman | Create/read-back comparisons and validation of persisted booking data |
 
----
+Testing includes positive, negative, and boundary scenarios. Findings are recorded as defects when the actual behavior differs from the expected behavior.
 
-## How to Run the Tests
+## Results at a Glance
+
+### Playwright UI results
+
+Each of the 10 UI cases was run against three SauceDemo user profiles.
+
+| User profile | Passed | Failed | Summary |
+|---|---:|---:|---|
+| `standard_user` | 10 | 0 | All checks passed |
+| `problem_user` | 7 | 3 | Sorting, checkout, and product image findings |
+| `error_user` | 8 | 2 | Sorting and checkout findings |
+
+The failures for `problem_user` and `error_user` reproduce behavior specific to those demo profiles. See the [complete UI results matrix](evidence/reports/ui-results.md).
+
+### Go API and backend results
+
+The combined Go report contains **19 checks: 12 passed and 7 failed**. This includes 15 API checks and 4 backend checks; the backend results were 1 passed and 3 failed. See the [detailed API and backend results](evidence/reports/api-test-results.md).
+
+### Defects documented
+
+The assessment documents **11 findings**: 5 UI, 3 API, and 3 backend defects. Reproduction steps, expected and actual behavior, severity, priority, and evidence references are in [docs/04-bug-reports.md](docs/04-bug-reports.md).
+
+## Running the Tests
 
 ### Prerequisites
 
-- Go 1.21 or newer
-- Node.js 18 or newer
-- Internet access
-- Postman, optional for manual API and backend execution
+- Go 1.21 or later
+- Node.js 18 or later
+- Internet access to the public demo applications
+- Postman (optional; for manual collection execution)
 
-### Run everything on Windows
+### Run the complete automated assessment
+
+From the repository root, run the script for your shell. The script runs the Go API/backend tests and then runs the Playwright UI tests for all three user profiles.
+
+**Windows PowerShell**
 
 ```powershell
 .\run-all.ps1
 ```
 
-### Run everything on Linux, macOS, or Git Bash
+**Linux, macOS, or Git Bash**
 
 ```bash
 ./run-all.sh
 ```
 
-### Run API and backend tests only
+The UI runner prints a separate Playwright run for each profile (`standard_user`, `problem_user`, and `error_user`), then generates the consolidated results matrix at `evidence/reports/ui-results.md`. Test screenshots are saved under `evidence/ui-auto/<user>/`.
 
-```bash
-cd api-tests
-go test -v ./...
-```
-
-### Run UI tests only
+### Run only the Playwright UI tests
 
 ```bash
 cd ui-tests
@@ -207,7 +73,7 @@ npx playwright install chromium
 npm run test:all
 ```
 
-Open a Playwright report:
+To open an individual HTML report:
 
 ```bash
 npm run report:standard
@@ -215,38 +81,60 @@ npm run report:problem
 npm run report:error
 ```
 
-### Run with Postman
+### Run only the Go API and backend tests
 
-1. Import `postman/Restful-Booker.postman_collection.json`.
-2. Open the Postman Collection Runner.
-3. Run the collection.
-4. Review request bodies, response bodies, response statuses, and assertions.
+```bash
+cd api-tests
+go test -v ./...
+```
 
----
+### Run the Postman collection
 
-## Interpretation of Results
+1. Import `postman/Restful-Booker.postman_collection.json` into Postman.
+2. Open the collection runner and run the requests.
+3. Review the response status, response body, and assertion results.
 
-A failed automated test represents a mismatch between expected application behavior and the actual result. It does not necessarily mean that the test implementation is incorrect.
+## Selected Evidence
 
-- `standard_user` is the expected control profile.
-- `problem_user` and `error_user` intentionally expose behavior defects.
-- Restful-Booker defects are public-demo API/backend findings.
+The repository contains per-test UI screenshots and individual Postman request evidence. The README shows a small selection; see the linked evidence folders and reports for the full set.
 
----
+| Evidence | Description |
+|---|---|
+| ![Playwright standard-user report showing all ten tests passed](evidence/reports/playwright-report-standard.png) | **Playwright report — standard user:** The HTML report shows all 10 UI tests passing for the control profile. The terminal command to run all three profiles is `npm run test:all` from `ui-tests/`; use `.\run-all.ps1` at the repository root to run UI and Go tests together. |
+| ![SauceDemo problem-user product image issue](evidence/ui-auto/problem_user/UI-09-failed.png) | **UI finding — product images:** The automated visual check found that `problem_user` does not display a distinct image for every product. |
+| ![Postman API collection run results](evidence/api-postman/postman-runner-1.png) | **Postman run — API and backend:** Collection runner evidence showing the request checks and their results. |
 
-## Evidence and Reports
+## Test Design and Reports
 
-- [API and backend result table](evidence/reports/api-test-results.md)
-- [UI pass/fail matrix](evidence/reports/ui-results.md)
-- [Playwright report evidence](evidence/reports/)
-- [API Postman evidence](evidence/api-postman/)
-- [Backend Postman evidence](evidence/backend-postman/)
-- [UI automated screenshots](evidence/ui-auto/)
-- [Manual UI defect screenshots](evidence/ui-manual/)
+- [UI test cases](docs/01-test-cases-ui.md)
+- [API test cases](docs/02-test-cases-api.md)
+- [Backend test cases](docs/03-test-cases-backend.md)
+- [Bug reports](docs/04-bug-reports.md)
+- [UI results matrix](evidence/reports/ui-results.md)
+- [API and backend results](evidence/reports/api-test-results.md)
 
-## Limitations
+## Repository Layout
 
-- Both applications are public, shared demo environments.
-- Public data and service behavior may change over time.
-- The backend database is not directly accessible, so persistence was verified through create/read API operations.
-- Only non-sensitive, made-up test data was used.
+```text
+.
+├── README.md
+├── run-all.ps1                         # Run Go and Playwright tests on Windows
+├── run-all.sh                          # Run Go and Playwright tests on Unix-like shells
+├── docs/                               # Test cases and defect reports
+├── ui-tests/                           # Playwright tests, configuration, and scripts
+├── api-tests/                          # Go API and backend tests
+├── postman/                            # Restful-Booker Postman collection
+└── evidence/
+    ├── reports/                        # Result summaries and report screenshots
+    ├── ui-auto/                        # Automated UI screenshots by user profile
+    ├── ui-manual/                      # Selected manual UI evidence
+    ├── api-postman/                    # API request and runner screenshots
+    └── backend-postman/                # Backend request and read-back screenshots
+```
+
+## Notes and Limitations
+
+- SauceDemo and Restful-Booker are public shared demo services; their behavior and availability may change.
+- The Restful-Booker database is not directly accessible. Backend persistence checks use API create and read-back operations.
+- `standard_user` is used as the UI control profile; the other profiles expose demo application issues.
+- Test data is synthetic. No private customer data is used.
