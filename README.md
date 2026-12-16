@@ -68,48 +68,68 @@ A test **fails** when the application does not behave as expected. Positive and 
 
 ### Playwright reports
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="evidence/reports/playwright-report-standard.png"><img src="evidence/reports/playwright-report-standard.png" alt="standard_user: 10 passed"></a><br><sub>standard_user: 10 passed</sub></td>
-<td width="50%" valign="top"><a href="evidence/reports/playwright-report-problem.png"><img src="evidence/reports/playwright-report-problem.png" alt="problem_user: 7 passed, 3 failed"></a><br><sub>problem_user: 7 passed, 3 failed</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="evidence/reports/playwright-report-error.png"><img src="evidence/reports/playwright-report-error.png" alt="error_user, earlier run: 8 passed, 2 failed"></a><br><sub>error_user, earlier run: 8 passed, 2 failed</sub></td>
-</tr>
-</table>
+**standard_user: 10 passed**
+
+<a href="evidence/reports/playwright-report-standard.png"><img src="evidence/reports/playwright-report-standard.png" alt="standard_user: 10 passed" width="100%"></a>
+
+**problem_user: 7 passed, 3 failed**
+
+<a href="evidence/reports/playwright-report-problem.png"><img src="evidence/reports/playwright-report-problem.png" alt="problem_user: 7 passed, 3 failed" width="100%"></a>
+
+**error_user, earlier run: 8 passed, 2 failed**
+
+<a href="evidence/reports/playwright-report-error.png"><img src="evidence/reports/playwright-report-error.png" alt="error_user, earlier run: 8 passed, 2 failed" width="100%"></a>
+
 
 ### Expected behaviour (`standard_user`)
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="evidence/ui-manual/TC-UI-01_standard_user.png"><img src="evidence/ui-manual/TC-UI-01_standard_user.png" alt="Wrong password is rejected"></a><br><sub>Wrong password is rejected</sub></td>
-<td width="50%" valign="top"><a href="evidence/ui-manual/TC-UI-02_standard_user.png"><img src="evidence/ui-manual/TC-UI-02_standard_user.png" alt="Product sorting works"></a><br><sub>Product sorting works</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="evidence/ui-manual/TC-UI-03_standard_user.png"><img src="evidence/ui-manual/TC-UI-03_standard_user.png" alt="Products listed in the cart"></a><br><sub>Products listed in the cart</sub></td>
-<td width="50%" valign="top"><a href="evidence/ui-manual/TC-UI-06_standard_user.png"><img src="evidence/ui-manual/TC-UI-06_standard_user.png" alt="Checkout blocks a missing last name"></a><br><sub>Checkout blocks a missing last name</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="evidence/ui-manual/TC-UI-05_standard_user.png"><img src="evidence/ui-manual/TC-UI-05_standard_user.png" alt="Checkout overview"></a><br><sub>Checkout overview</sub></td>
-<td width="50%" valign="top"><a href="evidence/ui-manual/TC-UI-05_standard_user_done.png"><img src="evidence/ui-manual/TC-UI-05_standard_user_done.png" alt="Order completed"></a><br><sub>Order completed</sub></td>
-</tr>
-</table>
+**Wrong password is rejected**
+
+<a href="evidence/ui-manual/TC-UI-01_standard_user.png"><img src="evidence/ui-manual/TC-UI-01_standard_user.png" alt="Wrong password is rejected" width="100%"></a>
+
+**Product sorting works**
+
+<a href="evidence/ui-manual/TC-UI-02_standard_user.png"><img src="evidence/ui-manual/TC-UI-02_standard_user.png" alt="Product sorting works" width="100%"></a>
+
+**Products listed in the cart**
+
+<a href="evidence/ui-manual/TC-UI-03_standard_user.png"><img src="evidence/ui-manual/TC-UI-03_standard_user.png" alt="Products listed in the cart" width="100%"></a>
+
+**Checkout blocks a missing last name**
+
+<a href="evidence/ui-manual/TC-UI-06_standard_user.png"><img src="evidence/ui-manual/TC-UI-06_standard_user.png" alt="Checkout blocks a missing last name" width="100%"></a>
+
+**Checkout overview**
+
+<a href="evidence/ui-manual/TC-UI-05_standard_user.png"><img src="evidence/ui-manual/TC-UI-05_standard_user.png" alt="Checkout overview" width="100%"></a>
+
+**Order completed**
+
+<a href="evidence/ui-manual/TC-UI-05_standard_user_done.png"><img src="evidence/ui-manual/TC-UI-05_standard_user_done.png" alt="Order completed" width="100%"></a>
+
 
 ### Defects found
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="evidence/ui-manual/BUG-02_dog_images.png"><img src="evidence/ui-manual/BUG-02_dog_images.png" alt="BUG-UI-01: every product shows the same image"></a><br><sub>BUG-UI-01: every product shows the same image</sub></td>
-<td width="50%" valign="top"><a href="evidence/ui-auto/problem_user/UI-04-failed.png"><img src="evidence/ui-auto/problem_user/UI-04-failed.png" alt="BUG-UI-02: products not sorted by price"></a><br><sub>BUG-UI-02: products not sorted by price</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="evidence/ui-manual/BUG-08_last_name.png"><img src="evidence/ui-manual/BUG-08_last_name.png" alt="BUG-UI-03: last name typing goes to the wrong field"></a><br><sub>BUG-UI-03: last name typing goes to the wrong field</sub></td>
-<td width="50%" valign="top"><a href="evidence/ui-manual/TC-UI-02_error_user.png"><img src="evidence/ui-manual/TC-UI-02_error_user.png" alt="BUG-UI-04: sorting shows an error popup"></a><br><sub>BUG-UI-04: sorting shows an error popup</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="evidence/ui-manual/BUG-09_last_name_error_user.png"><img src="evidence/ui-manual/BUG-09_last_name_error_user.png" alt="BUG-UI-05: last name field stays empty"></a><br><sub>BUG-UI-05: last name field stays empty</sub></td>
-</tr>
-</table>
+**BUG-UI-01: every product shows the same image**
+
+<a href="evidence/ui-manual/BUG-02_dog_images.png"><img src="evidence/ui-manual/BUG-02_dog_images.png" alt="BUG-UI-01: every product shows the same image" width="100%"></a>
+
+**BUG-UI-02: products not sorted by price**
+
+<a href="evidence/ui-auto/problem_user/UI-04-failed.png"><img src="evidence/ui-auto/problem_user/UI-04-failed.png" alt="BUG-UI-02: products not sorted by price" width="100%"></a>
+
+**BUG-UI-03: last name typing goes to the wrong field**
+
+<a href="evidence/ui-manual/BUG-08_last_name.png"><img src="evidence/ui-manual/BUG-08_last_name.png" alt="BUG-UI-03: last name typing goes to the wrong field" width="100%"></a>
+
+**BUG-UI-04: sorting shows an error popup**
+
+<a href="evidence/ui-manual/TC-UI-02_error_user.png"><img src="evidence/ui-manual/TC-UI-02_error_user.png" alt="BUG-UI-04: sorting shows an error popup" width="100%"></a>
+
+**BUG-UI-05: last name field stays empty**
+
+<a href="evidence/ui-manual/BUG-09_last_name_error_user.png"><img src="evidence/ui-manual/BUG-09_last_name_error_user.png" alt="BUG-UI-05: last name field stays empty" width="100%"></a>
+
 
 > File names of manual screenshots use their own numbering from the manual run; the captions give the matching bug ID.
 
@@ -139,49 +159,63 @@ Details: [API test cases](docs/02-test-cases-api.md) · [full results with data 
 
 ### Evidence: successful flow
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="evidence/api-postman/API-01.png"><img src="evidence/api-postman/API-01.png" alt="API-01: login returns a token"></a><br><sub>API-01: login returns a token</sub></td>
-<td width="50%" valign="top"><a href="evidence/api-postman/API-04.png"><img src="evidence/api-postman/API-04.png" alt="API-04: booking created"></a><br><sub>API-04: booking created</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="evidence/api-postman/API-05.png"><img src="evidence/api-postman/API-05.png" alt="API-05: booking read back"></a><br><sub>API-05: booking read back</sub></td>
-<td width="50%" valign="top"><a href="evidence/api-postman/API-06.png"><img src="evidence/api-postman/API-06.png" alt="API-06: booking updated with token"></a><br><sub>API-06: booking updated with token</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="evidence/api-postman/API-10.png"><img src="evidence/api-postman/API-10.png" alt="API-10: deleted booking returns 404"></a><br><sub>API-10: deleted booking returns 404</sub></td>
-</tr>
-</table>
+**API-01: login returns a token**
+
+<a href="evidence/api-postman/API-01.png"><img src="evidence/api-postman/API-01.png" alt="API-01: login returns a token" width="100%"></a>
+
+**API-04: booking created**
+
+<a href="evidence/api-postman/API-04.png"><img src="evidence/api-postman/API-04.png" alt="API-04: booking created" width="100%"></a>
+
+**API-05: booking read back**
+
+<a href="evidence/api-postman/API-05.png"><img src="evidence/api-postman/API-05.png" alt="API-05: booking read back" width="100%"></a>
+
+**API-06: booking updated with token**
+
+<a href="evidence/api-postman/API-06.png"><img src="evidence/api-postman/API-06.png" alt="API-06: booking updated with token" width="100%"></a>
+
+**API-10: deleted booking returns 404**
+
+<a href="evidence/api-postman/API-10.png"><img src="evidence/api-postman/API-10.png" alt="API-10: deleted booking returns 404" width="100%"></a>
+
 
 ### Evidence: permissions
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="evidence/api-postman/API-07.png"><img src="evidence/api-postman/API-07.png" alt="API-07: update without token returns 403"></a><br><sub>API-07: update without token returns 403</sub></td>
-<td width="50%" valign="top"><a href="evidence/api-postman/API-08.png"><img src="evidence/api-postman/API-08.png" alt="API-08: delete without token returns 403"></a><br><sub>API-08: delete without token returns 403</sub></td>
-</tr>
-</table>
+**API-07: update without token returns 403**
+
+<a href="evidence/api-postman/API-07.png"><img src="evidence/api-postman/API-07.png" alt="API-07: update without token returns 403" width="100%"></a>
+
+**API-08: delete without token returns 403**
+
+<a href="evidence/api-postman/API-08.png"><img src="evidence/api-postman/API-08.png" alt="API-08: delete without token returns 403" width="100%"></a>
+
 
 ### Evidence: defects
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="evidence/api-postman/API-02.png"><img src="evidence/api-postman/API-02.png" alt="BUG-API-01: wrong password returns 200"></a><br><sub>BUG-API-01: wrong password returns 200</sub></td>
-<td width="50%" valign="top"><a href="evidence/api-postman/API-09.png"><img src="evidence/api-postman/API-09.png" alt="BUG-API-02: delete returns 201 Created"></a><br><sub>BUG-API-02: delete returns 201 Created</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="evidence/api-postman/API-11.png"><img src="evidence/api-postman/API-11.png" alt="BUG-API-03: missing firstname returns 500"></a><br><sub>BUG-API-03: missing firstname returns 500</sub></td>
-</tr>
-</table>
+**BUG-API-01: wrong password returns 200**
+
+<a href="evidence/api-postman/API-02.png"><img src="evidence/api-postman/API-02.png" alt="BUG-API-01: wrong password returns 200" width="100%"></a>
+
+**BUG-API-02: delete returns 201 Created**
+
+<a href="evidence/api-postman/API-09.png"><img src="evidence/api-postman/API-09.png" alt="BUG-API-02: delete returns 201 Created" width="100%"></a>
+
+**BUG-API-03: missing firstname returns 500**
+
+<a href="evidence/api-postman/API-11.png"><img src="evidence/api-postman/API-11.png" alt="BUG-API-03: missing firstname returns 500" width="100%"></a>
+
 
 ### Postman collection runner
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="evidence/api-postman/postman-runner-1.png"><img src="evidence/api-postman/postman-runner-1.png" alt="Runner results, part 1"></a><br><sub>Runner results, part 1</sub></td>
-<td width="50%" valign="top"><a href="evidence/api-postman/postman-runner-2.png"><img src="evidence/api-postman/postman-runner-2.png" alt="Runner results, part 2"></a><br><sub>Runner results, part 2</sub></td>
-</tr>
-</table>
+**Runner results, part 1**
+
+<a href="evidence/api-postman/postman-runner-1.png"><img src="evidence/api-postman/postman-runner-1.png" alt="Runner results, part 1" width="100%"></a>
+
+**Runner results, part 2**
+
+<a href="evidence/api-postman/postman-runner-2.png"><img src="evidence/api-postman/postman-runner-2.png" alt="Runner results, part 2" width="100%"></a>
+
 
 ## Backend testing
 
@@ -198,33 +232,49 @@ The values above are from the automated Go run. The Postman screenshots below ar
 
 ### Request and read-back evidence
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="evidence/backend-postman/BE-01.png"><img src="evidence/backend-postman/BE-01.png" alt="BE-01 request: Valid booking"></a><br><sub>BE-01 request: Valid booking</sub></td>
-<td width="50%" valign="top"><a href="evidence/backend-postman/BE-01-readback.png"><img src="evidence/backend-postman/BE-01-readback.png" alt="BE-01 read-back: what was saved"></a><br><sub>BE-01 read-back: what was saved</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="evidence/backend-postman/BE-02.png"><img src="evidence/backend-postman/BE-02.png" alt="BE-02 request: Negative price"></a><br><sub>BE-02 request: Negative price</sub></td>
-<td width="50%" valign="top"><a href="evidence/backend-postman/BE-02-readback.png"><img src="evidence/backend-postman/BE-02-readback.png" alt="BE-02 read-back: what was saved"></a><br><sub>BE-02 read-back: what was saved</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="evidence/backend-postman/BE-03.png"><img src="evidence/backend-postman/BE-03.png" alt="BE-03 request: Checkout before check-in"></a><br><sub>BE-03 request: Checkout before check-in</sub></td>
-<td width="50%" valign="top"><a href="evidence/backend-postman/BE-03-readback.png"><img src="evidence/backend-postman/BE-03-readback.png" alt="BE-03 read-back: what was saved"></a><br><sub>BE-03 read-back: what was saved</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="evidence/backend-postman/BE-04.png"><img src="evidence/backend-postman/BE-04.png" alt="BE-04 request: Text price"></a><br><sub>BE-04 request: Text price</sub></td>
-<td width="50%" valign="top"><a href="evidence/backend-postman/BE-04-readback.png"><img src="evidence/backend-postman/BE-04-readback.png" alt="BE-04 read-back: what was saved"></a><br><sub>BE-04 read-back: what was saved</sub></td>
-</tr>
-</table>
+**BE-01 request: Valid booking**
+
+<a href="evidence/backend-postman/BE-01.png"><img src="evidence/backend-postman/BE-01.png" alt="BE-01 request: Valid booking" width="100%"></a>
+
+**BE-01 read-back: what was saved**
+
+<a href="evidence/backend-postman/BE-01-readback.png"><img src="evidence/backend-postman/BE-01-readback.png" alt="BE-01 read-back: what was saved" width="100%"></a>
+
+**BE-02 request: Negative price**
+
+<a href="evidence/backend-postman/BE-02.png"><img src="evidence/backend-postman/BE-02.png" alt="BE-02 request: Negative price" width="100%"></a>
+
+**BE-02 read-back: what was saved**
+
+<a href="evidence/backend-postman/BE-02-readback.png"><img src="evidence/backend-postman/BE-02-readback.png" alt="BE-02 read-back: what was saved" width="100%"></a>
+
+**BE-03 request: Checkout before check-in**
+
+<a href="evidence/backend-postman/BE-03.png"><img src="evidence/backend-postman/BE-03.png" alt="BE-03 request: Checkout before check-in" width="100%"></a>
+
+**BE-03 read-back: what was saved**
+
+<a href="evidence/backend-postman/BE-03-readback.png"><img src="evidence/backend-postman/BE-03-readback.png" alt="BE-03 read-back: what was saved" width="100%"></a>
+
+**BE-04 request: Text price**
+
+<a href="evidence/backend-postman/BE-04.png"><img src="evidence/backend-postman/BE-04.png" alt="BE-04 request: Text price" width="100%"></a>
+
+**BE-04 read-back: what was saved**
+
+<a href="evidence/backend-postman/BE-04-readback.png"><img src="evidence/backend-postman/BE-04-readback.png" alt="BE-04 read-back: what was saved" width="100%"></a>
+
 
 ### Postman runner
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="evidence/backend-postman/run_1.png"><img src="evidence/backend-postman/run_1.png" alt="Backend run, part 1"></a><br><sub>Backend run, part 1</sub></td>
-<td width="50%" valign="top"><a href="evidence/backend-postman/run_2.png"><img src="evidence/backend-postman/run_2.png" alt="Backend run, part 2"></a><br><sub>Backend run, part 2</sub></td>
-</tr>
-</table>
+**Backend run, part 1**
+
+<a href="evidence/backend-postman/run_1.png"><img src="evidence/backend-postman/run_1.png" alt="Backend run, part 1" width="100%"></a>
+
+**Backend run, part 2**
+
+<a href="evidence/backend-postman/run_2.png"><img src="evidence/backend-postman/run_2.png" alt="Backend run, part 2" width="100%"></a>
+
 
 ## Defects
 
