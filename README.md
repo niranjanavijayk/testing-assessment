@@ -1,6 +1,5 @@
 # Backend, API, and UI Testing Assessment
 
-**Name:** Niranjana Vijay K  
 **Assessment date:** 16 December 2026  
 
 This repository documents the test design, manual and automated execution, results, and defects identified while testing the SauceDemo web application and the Restful-Booker API.
